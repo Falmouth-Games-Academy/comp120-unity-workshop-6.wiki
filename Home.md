@@ -47,12 +47,21 @@ For those of you with some experience of using Unity, there’s a lot of scope t
 Boss mode
 For those of you with a lot of Unity experience, here are some topics that will allow you to drive advanced functionality in Unity, particularly in areas like the new entity component system (ECS) and shader-based rendering approaches.
 33.	https://www.youtube.com/watch?v=_U9wRgQyy6s (ECS)
+
 34.	https://learn.unity.com/tutorial/entity-component-system#
+
 35.	https://learn.unity.com/tutorial/create-an-ability-system-with-scriptable-objects
+
 36.	https://www.youtube.com/watch?v=L_Bzcw9tqTc (gpu grass sway)
+
 37.	https://www.youtube.com/watch?v=R6D1b7zZHHA (smoke vfx)
+
 38.	https://www.youtube.com/watch?v=FvZNVQuLDjI (vfx)
+
 39.	https://www.youtube.com/watch?v=KGGB5LFEejg (hologram fx)
+
 40.	https://www.youtube.com/watch?v=Ar9eIn4z6XE (shadergraph)
+
 41.	https://www.youtube.com/watch?v=Vg0L9aCRWPE (toon water)
+
 42.	https://www.linkedin.com/learning/unity-integrating-gps-and-points-of-interest/learn-how-to-use-gps-with-android-and-ios?u=56738929
