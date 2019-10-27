@@ -1,4 +1,5 @@
 New to Unity
+
 For those of you that would describe yourselves as being new to unity, here are a few resources to look at.
 Much of this content draws from Unity’s introductory learning materials, with content explaining how unity works as a concept and a tool along with some step-by-step walkthroughs of making games of different types.
 
@@ -25,6 +26,7 @@ Much of this content draws from Unity’s introductory learning materials, with 
 
 
 Intermediate
+
 For those of you with some experience of using Unity, there’s a lot of scope to level up your development skills by gaining a deeper understanding of how features work and including advanced features that are not always necessary to make a game but can help greatly with functionality and effective development, particularly as you start moving into more team-based development.
 
 19.	https://learn.unity.com/tutorial/editor-scripting#
@@ -45,6 +47,7 @@ For those of you with some experience of using Unity, there’s a lot of scope t
 
 
 Boss mode
+
 For those of you with a lot of Unity experience, here are some topics that will allow you to drive advanced functionality in Unity, particularly in areas like the new entity component system (ECS) and shader-based rendering approaches.
 
 33.	https://www.youtube.com/watch?v=_U9wRgQyy6s (ECS)
